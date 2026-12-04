@@ -2,14 +2,15 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#081114">
 <title>Ramon Barros Farias — Perfil Profissional</title>
-<meta name="description" content="Analista de Suporte e Sistemas ERP, Reforma Tributária (IBS/CBS), SQL e desenvolvimento web — Manaus, AM.">
+<meta name="description" content="Analista de Suporte e Sistemas ERP, Reforma Tributária (IBS/CBS), SQL e desenvolvimento web — Manaus/AM e São Paulo/SP.">
 <meta property="og:title" content="Ramon Barros Farias">
 <meta property="og:description" content="Analista de Suporte e Sistemas ERP · Reforma Tributária · SQL · Dev Web">
 <meta property="og:image" content="./foto.jpg">
 <link rel="icon" href="./foto.jpg">
-<style>html{scroll-behavior:smooth}section[id]{scroll-margin-top:80px}</style>
+<style>html{scroll-behavior:smooth}section[id]{scroll-margin-top:80px}body{overflow-x:hidden}</style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
 <style>
@@ -17,59 +18,62 @@ body{margin:0;background:#081114}
 a{color:#5EEAD4;text-decoration:none}a:hover{color:#99F6E4}
 .cover{background-color:#0B1E22;background-image:linear-gradient(rgba(94,234,212,.09) 1px,transparent 1px),linear-gradient(90deg,rgba(94,234,212,.09) 1px,transparent 1px);background-size:32px 32px}
 .card{transition:border-color .2s}.card:hover{border-color:#2DD4BF !important}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}img{max-width:100%}
+@media (max-width:760px){.nl{display:none !important}.wrap{padding:16px 14px 56px !important;gap:14px !important}.hero{padding:0 20px 24px !important;margin-top:-60px !important;gap:16px !important}.avatar{width:120px !important;height:120px !important}.hero h1{font-size:32px !important}.hero .sub{font-size:16px !important}.box{padding:22px 20px !important;border-radius:16px !important}.cover{height:140px !important;padding:14px 16px !important}.cover code{font-size:11px !important}.hbtn{flex:1 1 auto;justify-content:center}.hbtns{width:100%}.cols{gap:14px !important}}
+@media (max-width:400px){.hero h1{font-size:28px !important}.cover code{display:none}.brand{font-size:13px !important}.navw{padding:12px 14px !important}}
 </style>
 </head>
 <body>
 <div style="min-height: 100vh; background: #081114; color: #E6F1F2; font-family: Inter, system-ui, sans-serif; font-size: 15px; line-height: 1.6">
 
 <header style="position: sticky; top: 0; z-index: 5; background: rgba(8,17,20,.88); backdrop-filter: blur(12px); border-bottom: 1px solid #16282D">
-<nav style="max-width: 1180px; margin: 0 auto; padding: 14px 24px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
-<a href="#topo" style="font-family: 'JetBrains Mono', monospace; font-size: 15px; color: #E6F1F2; font-weight: 500">&lt;rbf<span style="color: #2DD4BF">.dev</span> /&gt;</a>
+<nav class="navw" style="max-width: 1180px; margin: 0 auto; padding: 14px 24px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
+<a href="#topo" class="brand" style="font-family: 'JetBrains Mono', monospace; font-size: 15px; color: #E6F1F2; font-weight: 500">&lt;rbf<span style="color: #2DD4BF">.dev</span> /&gt;</a>
 <div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: center; font-size: 14px">
-<a href="#sobre" style="color: #A9BDC1">Sobre</a>
-<a href="#experiencia" style="color: #A9BDC1">Experiência</a>
-<a href="#projetos" style="color: #A9BDC1">Projetos</a>
-<a href="#formacao" style="color: #A9BDC1">Formação</a>
+<a href="#sobre" class="nl" style="color: #A9BDC1">Sobre</a>
+<a href="#experiencia" class="nl" style="color: #A9BDC1">Experiência</a>
+<a href="#projetos" class="nl" style="color: #A9BDC1">Projetos</a>
+<a href="#formacao" class="nl" style="color: #A9BDC1">Formação</a>
 <a href="https://wa.me/5592999994955" style="padding: 10px 18px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; border-radius: 999px; background: #2DD4BF; color: #04201C; font-weight: 600">Fale comigo</a>
 </div>
 </nav>
 </header>
 
-<main id="topo" style="max-width: 1180px; margin: 0 auto; padding: 24px 24px 80px; display: flex; flex-direction: column; gap: 20px">
+<main id="topo" class="wrap" style="max-width: 1180px; margin: 0 auto; padding: 24px 24px 80px; display: flex; flex-direction: column; gap: 20px">
 
 <section style="border: 1px solid #16282D; border-radius: 20px; overflow: hidden; background: #0C181C">
 <div class="cover" style="height: 200px; position: relative; display: flex; align-items: flex-end; justify-content: flex-end; padding: 20px 28px; box-sizing: border-box">
 <code style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #7FD9CB; text-align: right; line-height: 1.7">SELECT * FROM carreira<br>WHERE foco IN ('ERP','Fiscal','Dados','Dev');</code>
 </div>
-<div style="padding: 0 32px 32px; display: flex; flex-wrap: wrap; gap: 28px; align-items: flex-end; margin-top: -72px; position: relative">
-<div style="width: 168px; height: 168px; border-radius: 50%; border: 4px solid #0C181C; outline: 2px solid #2DD4BF; background: #12262B; overflow: hidden; flex-shrink: 0">
+<div class="hero" style="padding: 0 32px 32px; display: flex; flex-wrap: wrap; gap: 28px; align-items: flex-end; margin-top: -72px; position: relative">
+<div class="avatar" style="width: 168px; height: 168px; border-radius: 50%; border: 4px solid #0C181C; outline: 2px solid #2DD4BF; background: #12262B; overflow: hidden; flex-shrink: 0">
 <img src="./foto.jpg" alt="Foto de Ramon Barros Farias" style="width: 100%; height: 100%; object-fit: cover; display: block">
 </div>
 <div style="flex: 999 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 8px">
 <div style="display: inline-flex; align-self: flex-start; align-items: center; gap: 8px; padding: 4px 12px; border-radius: 999px; border: 1px solid #1F4A45; background: #0E2A27; font-size: 12px; color: #99F6E4; font-family: 'JetBrains Mono', monospace"><span style="width: 8px; height: 8px; border-radius: 50%; background: #2DD4BF"></span>Aberto a oportunidades</div>
 <h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 44px; line-height: 1.1; font-weight: 700; letter-spacing: -0.02em">Ramon Barros Farias</h1>
-<p style="margin: 0; font-size: 18px; color: #CFE0E2">Analista de Suporte e Sistemas ERP · Reforma Tributária (IBS/CBS) · SQL · Desenvolvedor Web</p>
-<p style="margin: 0; font-size: 14px; color: #A9BDC1">Manaus, AM · Patrimônio Tecnologia Ltda · Pós-graduado em Banco de Dados</p>
+<p class="sub" style="margin: 0; font-size: 18px; color: #CFE0E2">Analista de Suporte e Sistemas ERP · Reforma Tributária (IBS/CBS) · SQL · Desenvolvedor Web</p>
+<p style="margin: 0; font-size: 14px; color: #A9BDC1">Manaus/AM · São Paulo/SP · Patrimônio Tecnologia Ltda · Pós-graduado em Banco de Dados</p>
 </div>
-<div style="display: flex; flex-wrap: wrap; gap: 12px">
-<a href="mailto:rbf.docs@gmail.com" style="min-height: 44px; padding: 0 22px; display: inline-flex; align-items: center; border-radius: 999px; background: #2DD4BF; color: #04201C; font-weight: 600">Contato</a>
-<a href="https://linktr.ee/ramonbf" style="min-height: 44px; padding: 0 22px; display: inline-flex; align-items: center; border-radius: 999px; border: 1px solid #2B4A50; color: #E6F1F2; font-weight: 500">Linktree</a>
-<a href="https://github.com/RamonBarrosFarias" style="min-height: 44px; padding: 0 22px; display: inline-flex; align-items: center; border-radius: 999px; border: 1px solid #2B4A50; color: #E6F1F2; font-weight: 500">GitHub</a>
+<div class="hbtns" style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="mailto:rbf.docs@gmail.com" class="hbtn" style="min-height: 44px; padding: 0 22px; display: inline-flex; align-items: center; border-radius: 999px; background: #2DD4BF; color: #04201C; font-weight: 600">Contato</a>
+<a href="https://linktr.ee/ramonbf" class="hbtn" style="min-height: 44px; padding: 0 22px; display: inline-flex; align-items: center; border-radius: 999px; border: 1px solid #2B4A50; color: #E6F1F2; font-weight: 500">Linktree</a>
+<a href="https://github.com/RamonBarrosFarias" class="hbtn" style="min-height: 44px; padding: 0 22px; display: inline-flex; align-items: center; border-radius: 999px; border: 1px solid #2B4A50; color: #E6F1F2; font-weight: 500">GitHub</a>
 </div>
 </div>
 </section>
 
-<div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start">
+<div class="cols" style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start">
 
 <div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
 
-<section id="sobre" style="border: 1px solid #16282D; border-radius: 20px; background: #0C181C; padding: 28px 32px">
+<section id="sobre" style="border: 1px solid #16282D; border-radius: 20px; background: #0C181C; padding: 28px 32px" class="box">
 <p style="margin: 0 0 8px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #2DD4BF">// sobre</p>
 <h2 style="margin: 0 0 12px; font-family: 'Space Grotesk', sans-serif; font-size: 24px">Resumo do perfil</h2>
 <p style="margin: 0; color: #CFE0E2">Graduado em Gestão de TI e pós-graduado em Banco de Dados, com experiência em suporte a sistemas ERP, processos fiscais (IBS/CBS, IVA, split payment), testes funcionais (QA) e SQL (ADS e SQL Server). Vivência prévia em coordenação de Service Desk e atendimento ao usuário. Também desenvolvo sistemas próprios e para clientes — web, desktop e mobile — transformando planilhas e rotinas em aplicações.</p>
 </section>
 
-<section id="experiencia" style="border: 1px solid #16282D; border-radius: 20px; background: #0C181C; padding: 28px 32px">
+<section id="experiencia" style="border: 1px solid #16282D; border-radius: 20px; background: #0C181C; padding: 28px 32px" class="box">
 <p style="margin: 0 0 8px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #2DD4BF">// experiência</p>
 <h2 style="margin: 0 0 20px; font-family: 'Space Grotesk', sans-serif; font-size: 24px">Experiência profissional</h2>
 <div style="display: flex; flex-direction: column; gap: 0; border-left: 1px solid #1F3A3F; margin-left: 6px">
@@ -114,10 +118,10 @@ a{color:#5EEAD4;text-decoration:none}a:hover{color:#99F6E4}
 </div>
 </section>
 
-<section id="projetos" style="border: 1px solid #16282D; border-radius: 20px; background: #0C181C; padding: 28px 32px">
+<section id="projetos" style="border: 1px solid #16282D; border-radius: 20px; background: #0C181C; padding: 28px 32px" class="box">
 <p style="margin: 0 0 8px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #2DD4BF">// projetos</p>
 <h2 style="margin: 0 0 20px; font-family: 'Space Grotesk', sans-serif; font-size: 24px">Projetos em destaque</h2>
-<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 14px">
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(240px, 100%), 1fr)); gap: 14px">
 <div class="card" style="border: 1px solid #1C3237; border-radius: 14px; padding: 18px; background: #0F1F23"><h3 style="margin: 0 0 6px; font-size: 16px">Parallello</h3><p style="margin: 0 0 12px; font-size: 14px; color: #A9BDC1">Plataforma que unifica apps de pré-venda, ruptura, acompanhamento de vendas e pesquisa de relatórios.</p><p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #7FD9CB">Electron · React · SQL</p></div>
 <div class="card" style="border: 1px solid #1C3237; border-radius: 14px; padding: 18px; background: #0F1F23"><h3 style="margin: 0 0 6px; font-size: 16px">ATIVO PDV</h3><p style="margin: 0 0 12px; font-size: 14px; color: #A9BDC1">Ponto de venda com integração TEF via CliSiTef.</p><p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #7FD9CB">Desktop · TEF</p></div>
 <div class="card" style="border: 1px solid #1C3237; border-radius: 14px; padding: 18px; background: #0F1F23"><h3 style="margin: 0 0 6px; font-size: 16px">Ativo.OS</h3><p style="margin: 0 0 12px; font-size: 14px; color: #A9BDC1">Gestão de ordens de serviço na web.</p><a href="https://ativo-os.vercel.app" style="font-family: 'JetBrains Mono', monospace; font-size: 12px">ativo-os.vercel.app ↗</a></div>
@@ -130,21 +134,21 @@ a{color:#5EEAD4;text-decoration:none}a:hover{color:#99F6E4}
 
 <aside style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
 
-<section style="border: 1px solid #16282D; border-radius: 20px; background: #0C181C; padding: 24px">
+<section style="border: 1px solid #16282D; border-radius: 20px; background: #0C181C; padding: 24px" class="box">
 <p style="margin: 0 0 14px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #2DD4BF">// stack</p>
 <div style="display: flex; flex-wrap: wrap; gap: 8px; font-size: 13px">
 <span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #24433F; color: #CFE0E2">SQL Server</span><span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #24433F; color: #CFE0E2">Advantage DB</span><span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #24433F; color: #CFE0E2">MySQL</span><span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #24433F; color: #CFE0E2">OracleDB</span><span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #24433F; color: #CFE0E2">React</span><span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #24433F; color: #CFE0E2">Vite</span><span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #24433F; color: #CFE0E2">Electron</span><span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #24433F; color: #CFE0E2">Supabase</span><span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #24433F; color: #CFE0E2">PWA</span><span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #24433F; color: #CFE0E2">VBA / Excel</span>
 </div>
 </section>
 
-<section style="border: 1px solid #16282D; border-radius: 20px; background: #0C181C; padding: 24px">
+<section style="border: 1px solid #16282D; border-radius: 20px; background: #0C181C; padding: 24px" class="box">
 <p style="margin: 0 0 14px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #2DD4BF">// competências</p>
 <ul style="margin: 0; padding: 0 0 0 18px; color: #CFE0E2; font-size: 14px; display: flex; flex-direction: column; gap: 4px">
 <li>Desenvolvimento web</li><li>Administração de banco de dados</li><li>Processos fiscais e tributários</li><li>Testes funcionais (QA)</li><li>Redes e manutenção de computadores</li><li>Office avançado</li><li>Marketing digital</li><li>CorelDraw, Photoshop e fotografia</li><li>Compras públicas</li>
 </ul>
 </section>
 
-<section id="formacao" style="border: 1px solid #16282D; border-radius: 20px; background: #0C181C; padding: 24px">
+<section id="formacao" style="border: 1px solid #16282D; border-radius: 20px; background: #0C181C; padding: 24px" class="box">
 <p style="margin: 0 0 14px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #2DD4BF">// formação</p>
 <h3 style="margin: 0; font-size: 15px">Pós-graduação em Banco de Dados</h3>
 <p style="margin: 2px 0 14px; font-size: 13px; color: #A9BDC1">Centro Universitário Fametro · 2023</p>
@@ -152,13 +156,13 @@ a{color:#5EEAD4;text-decoration:none}a:hover{color:#99F6E4}
 <p style="margin: 2px 0 0; font-size: 13px; color: #A9BDC1">Universidade Paulista – UNIP · 2019</p>
 </section>
 
-<section style="border: 1px solid #1F4A45; border-radius: 20px; background: #0E2226; padding: 24px">
+<section style="border: 1px solid #1F4A45; border-radius: 20px; background: #0E2226; padding: 24px" class="box">
 <p style="margin: 0 0 14px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #2DD4BF">// contato</p>
 <div style="display: flex; flex-direction: column; gap: 10px; font-size: 14px">
 <a href="mailto:rbf.docs@gmail.com">rbf.docs@gmail.com</a>
 <a href="https://wa.me/5592999994955">(92) 99999-4955</a>
 <a href="https://linktr.ee/ramonbf">linktr.ee/ramonbf</a>
-<span style="color: #A9BDC1">Manaus, AM</span>
+<span style="color: #A9BDC1">Manaus/AM · São Paulo/SP</span>
 </div>
 </section>
 </aside>
