@@ -3,173 +3,326 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#081114">
-<title>Ramon Barros Farias — Perfil Profissional</title>
-<meta name="description" content="Analista de Suporte e Sistemas ERP, Reforma Tributária (IBS/CBS), SQL e desenvolvimento web — Manaus/AM e São Paulo/SP.">
-<meta property="og:title" content="Ramon Barros Farias">
-<meta property="og:description" content="Analista de Suporte e Sistemas ERP · Reforma Tributária · SQL · Dev Web">
-<meta property="og:image" content="./foto.jpg">
+<meta name="theme-color" content="#070D10">
+<title>Ramon Barros Farias — Analista de Sistemas ERP, Fiscal e SQL</title>
+<meta name="description" content="Analista de Suporte e Sistemas ERP com foco em Reforma Tributária (IBS/CBS), banco de dados SQL e desenvolvimento de sistemas. Manaus/AM e São Paulo/SP.">
+<meta property="og:title" content="Ramon Barros Farias — Sistemas ERP, Fiscal e SQL">
+<meta property="og:description" content="Suporte ERP · Reforma Tributária (IBS/CBS) · SQL · Desenvolvimento de sistemas">
+<meta property="og:image" content="https://perfil-ramon.vercel.app/foto.jpg">
+<meta property="og:url" content="https://perfil-ramon.vercel.app/">
+<meta property="og:type" content="profile">
 <link rel="icon" href="./foto.jpg">
-<style>html{scroll-behavior:smooth}section[id]{scroll-margin-top:80px}body{overflow-x:hidden}</style>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
-body{margin:0;background:#081114}
-a{color:#5EEAD4;text-decoration:none}a:hover{color:#99F6E4}
-.cover{background-color:#0B1E22;background-image:linear-gradient(rgba(94,234,212,.09) 1px,transparent 1px),linear-gradient(90deg,rgba(94,234,212,.09) 1px,transparent 1px);background-size:32px 32px}
-.card{transition:border-color .2s}.card:hover{border-color:#2DD4BF !important}
-*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}img{max-width:100%}
-@media (max-width:760px){.nl{display:none !important}.wrap{padding:16px 14px 56px !important;gap:14px !important}.hero{padding:0 20px 24px !important;margin-top:-60px !important;gap:16px !important}.avatar{width:120px !important;height:120px !important}.hero h1{font-size:32px !important}.hero .sub{font-size:16px !important}.box{padding:22px 20px !important;border-radius:16px !important}.cover{height:140px !important;padding:14px 16px !important}.cover code{font-size:11px !important}.hbtn{flex:1 1 auto;justify-content:center}.hbtns{width:100%}.cols{gap:14px !important}}
-@media (max-width:400px){.hero h1{font-size:28px !important}.cover code{display:none}.brand{font-size:13px !important}.navw{padding:12px 14px !important}}
+:root{--bg:#070D10;--s1:#0C1519;--s2:#111D22;--line:#1B2C32;--line2:#27414A;--tx:#EAF3F4;--tx2:#B4C7CB;--tx3:#8CA3A8;--ac:#2DD4BF;--ac2:#5EEAD4;--acd:#0E2E2A;--onac:#03201C}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:Inter,system-ui,sans-serif;font-size:16px;line-height:1.6;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--ac);outline-offset:3px;border-radius:8px}
+.frame{container-type:inline-size;background:var(--bg);position:relative;overflow:hidden}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px}
+.mono{font-family:'JetBrains Mono',ui-monospace,monospace}
+.glow{position:absolute;width:720px;height:720px;border-radius:50%;background:radial-gradient(circle,rgba(45,212,191,.16),transparent 65%);top:-260px;right:-180px;pointer-events:none}
+.gridbg{position:absolute;inset:0 0 auto 0;height:760px;background-image:linear-gradient(rgba(94,234,212,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(94,234,212,.05) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:linear-gradient(#000 40%,transparent);mask-image:linear-gradient(#000 40%,transparent);pointer-events:none}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:10;background:rgba(7,13,16,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.logo{font-size:15px;font-weight:500}
+.logo span{color:var(--ac)}
+.links{display:flex;gap:28px;font-size:14px;color:var(--tx2)}
+.links a:hover{color:var(--tx)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 22px;border-radius:12px;font-weight:600;font-size:15px;white-space:nowrap;transition:transform .15s,background .15s,border-color .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn-p{background:var(--ac);color:var(--onac)}
+.btn-p:hover{background:var(--ac2)}
+.btn-s{border:1px solid var(--line2);color:var(--tx);background:rgba(255,255,255,.02)}
+.btn-s:hover{border-color:var(--ac)}
+.btn-sm{min-height:40px;padding:0 16px;font-size:14px;border-radius:10px}
+.ic{width:18px;height:18px;flex-shrink:0}
+
+/* hero */
+.hero{padding:88px 0 72px;position:relative}
+.hero .wrap{display:grid;grid-template-columns:1.25fr .9fr;gap:64px;align-items:center}
+.badge{display:inline-flex;align-items:center;gap:10px;padding:6px 14px 6px 10px;border:1px solid #1F4A45;background:var(--acd);border-radius:999px;font-size:13px;color:var(--ac2)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--ac);box-shadow:0 0 0 4px rgba(45,212,191,.18)}
+h1{font-family:'Space Grotesk',Inter,sans-serif;font-size:60px;line-height:1.04;letter-spacing:-0.03em;margin:22px 0 20px;font-weight:700;text-wrap:balance}
+h1 em{font-style:normal;color:var(--ac)}
+.lead{font-size:19px;color:var(--tx2);max-width:560px;margin:0 0 32px}
+.lead b{color:var(--tx);font-weight:600}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.meta{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:28px;font-size:14px;color:var(--tx3)}
+.meta span{display:inline-flex;align-items:center;gap:8px}
+.photo{position:relative;justify-self:end;width:100%;max-width:420px}
+.photo .img{aspect-ratio:4/5;border-radius:28px;overflow:hidden;border:1px solid var(--line2);background:var(--s2)}
+.photo .img img{width:100%;height:100%;object-fit:cover;object-position:center 30%}
+.chip{position:absolute;display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:14px;background:rgba(12,21,25,.92);border:1px solid var(--line2);font-size:13px;box-shadow:0 12px 32px rgba(0,0,0,.35)}
+.chip b{display:block;font-size:14px;color:var(--tx)}
+.chip small{color:var(--tx3);font-size:12px}
+.chip .sq{width:34px;height:34px;border-radius:10px;background:var(--acd);display:grid;place-items:center;color:var(--ac)}
+.c1{left:-36px;top:56px}
+.c2{right:-20px;bottom:64px}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid var(--line);border-radius:20px;background:var(--s1);overflow:hidden}
+.stat{padding:26px 28px;border-left:1px solid var(--line)}
+.stat:first-child{border-left:0}
+.stat b{display:block;font-family:'Space Grotesk',sans-serif;font-size:34px;line-height:1.1;font-weight:700}
+.stat span{color:var(--tx3);font-size:14px}
+
+/* sections */
+section.sec{padding:104px 0 0}
+.eyebrow{font-size:13px;color:var(--ac);margin:0 0 12px}
+h2{font-family:'Space Grotesk',sans-serif;font-size:42px;line-height:1.1;letter-spacing:-0.02em;margin:0 0 16px;font-weight:700;text-wrap:balance}
+.sub{color:var(--tx2);font-size:17px;max-width:620px;margin:0 0 44px}
+
+/* bento */
+.bento{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}
+.card{background:var(--s1);border:1px solid var(--line);border-radius:22px;padding:28px;transition:border-color .2s}
+.card:hover{border-color:var(--line2)}
+.card h3{font-size:20px;margin:18px 0 8px;font-weight:600;letter-spacing:-0.01em}
+.card p{margin:0;color:var(--tx2);font-size:15px}
+.icb{width:44px;height:44px;border-radius:12px;background:var(--acd);color:var(--ac);display:grid;place-items:center}
+.b1{grid-column:span 4}.b2{grid-column:span 2}.b3{grid-column:span 2}.b4{grid-column:span 4}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.tag{font-size:12.5px;padding:5px 11px;border-radius:8px;background:var(--s2);border:1px solid var(--line);color:var(--tx2)}
+.b1{background:linear-gradient(180deg,#0E1D21,var(--s1))}
+
+/* timeline */
+.tl{display:grid;grid-template-columns:260px 1fr;gap:0 48px}
+.tl-side{position:sticky;top:100px;align-self:start}
+.jobs{display:flex;flex-direction:column;gap:14px}
+.job{display:grid;grid-template-columns:150px 1fr;gap:24px;padding:24px 28px;border:1px solid var(--line);border-radius:20px;background:var(--s1)}
+.job.now{border-color:#1F4A45;background:linear-gradient(180deg,#0D201F,var(--s1))}
+.when{font-size:13px;color:var(--tx3);padding-top:3px}
+.job.now .when{color:var(--ac)}
+.job h3{margin:0;font-size:18px;font-weight:600}
+.org{color:var(--tx3);font-size:14px;margin:2px 0 10px}
+.job p,.job li{color:var(--tx2);font-size:15px;margin:0}
+.job ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:4px}
+
+/* projects */
+.proj{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.pc{display:flex;flex-direction:column;gap:10px;padding:26px;border:1px solid var(--line);border-radius:20px;background:var(--s1);min-height:200px}
+.pc .top{display:flex;justify-content:space-between;align-items:center}
+.pc h3{margin:6px 0 0;font-size:18px;font-weight:600}
+.pc p{margin:0;color:var(--tx2);font-size:15px;flex:1}
+.pc .st{font-size:12.5px;color:var(--ac2)}
+.kind{font-size:12px;color:var(--tx3);border:1px solid var(--line2);border-radius:999px;padding:3px 10px}
+
+/* stack + edu */
+.two{display:grid;grid-template-columns:1.3fr 1fr;gap:16px}
+.grp{margin-top:18px}
+.grp h4{margin:0 0 10px;font-size:13px;color:var(--tx3);font-weight:500}
+.edu{display:flex;flex-direction:column;gap:18px;margin-top:18px}
+.edu div{padding-left:16px;border-left:2px solid var(--line2)}
+.edu b{display:block;font-size:16px}
+.edu span{color:var(--tx3);font-size:14px}
+
+/* cta */
+.cta{margin:104px 0 0;padding:56px;border-radius:28px;border:1px solid #1F4A45;background:radial-gradient(120% 140% at 100% 0%,rgba(45,212,191,.18),transparent 55%),var(--s1);display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:center}
+.cta h2{margin-bottom:12px}
+.cta p{color:var(--tx2);margin:0}
+.clist{display:flex;flex-direction:column;gap:10px}
+.cl{display:flex;align-items:center;gap:14px;min-height:56px;padding:0 18px;border-radius:14px;border:1px solid var(--line2);background:rgba(7,13,16,.5);font-size:15px}
+.cl:hover{border-color:var(--ac)}
+.cl .ic{color:var(--ac)}
+.cl small{margin-left:auto;color:var(--tx3);font-size:12px}
+footer{padding:48px 0 40px;color:var(--tx3);font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:28px}
+
+/* ---- tablet ---- */
+@container (max-width:1020px){
+ .hero .wrap{grid-template-columns:1fr;gap:56px}
+ .photo{justify-self:start;max-width:360px}
+ .tl{grid-template-columns:1fr}.tl-side{position:static}
+ .proj{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .two,.cta{grid-template-columns:1fr}
+ .b1,.b2,.b3,.b4{grid-column:span 3}
+}
+/* ---- mobile ---- */
+@container (max-width:640px){
+ .wrap{padding:0 20px}
+ .links,.nav .btn-s{display:none}
+ .nav .wrap{height:60px}
+ .hero{padding:48px 0 48px}
+ .hero .wrap{gap:40px}
+ h1{font-size:38px;margin:18px 0 16px}
+ .lead{font-size:17px;margin-bottom:26px}
+ .ctas .btn{flex:1 1 100%}
+ .photo{max-width:100%}
+ .photo .img{aspect-ratio:1/1;border-radius:22px}
+ .c1{left:12px;top:12px}.c2{right:12px;bottom:12px}
+ .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .stat{padding:20px}.stat:nth-child(3){border-left:0}.stat:nth-child(n+3){border-top:1px solid var(--line)}
+ .stat b{font-size:28px}
+ section.sec{padding-top:72px}
+ h2{font-size:30px}
+ .sub{font-size:16px;margin-bottom:28px}
+ .bento{grid-template-columns:1fr}.b1,.b2,.b3,.b4{grid-column:auto}
+ .card{padding:22px}
+ .job{grid-template-columns:1fr;gap:6px;padding:20px}
+ .proj{grid-template-columns:1fr}
+ .pc{min-height:0;padding:22px}
+ .cta{padding:28px 22px;margin-top:72px;border-radius:22px}
+ .cl small{display:none}
+}
 </style>
 </head>
 <body>
-<div style="min-height: 100vh; background: #081114; color: #E6F1F2; font-family: Inter, system-ui, sans-serif; font-size: 15px; line-height: 1.6">
+<div class="frame site" style="">
+<div class="gridbg"></div><div class="glow"></div>
 
-<header style="position: sticky; top: 0; z-index: 5; background: rgba(8,17,20,.88); backdrop-filter: blur(12px); border-bottom: 1px solid #16282D">
-<nav class="navw" style="max-width: 1180px; margin: 0 auto; padding: 14px 24px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
-<a href="#topo" class="brand" style="font-family: 'JetBrains Mono', monospace; font-size: 15px; color: #E6F1F2; font-weight: 500">&lt;rbf<span style="color: #2DD4BF">.dev</span> /&gt;</a>
-<div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: center; font-size: 14px">
-<a href="#sobre" class="nl" style="color: #A9BDC1">Sobre</a>
-<a href="#experiencia" class="nl" style="color: #A9BDC1">Experiência</a>
-<a href="#projetos" class="nl" style="color: #A9BDC1">Projetos</a>
-<a href="#formacao" class="nl" style="color: #A9BDC1">Formação</a>
-<a href="https://wa.me/5592999994955" style="padding: 10px 18px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; border-radius: 999px; background: #2DD4BF; color: #04201C; font-weight: 600">Fale comigo</a>
-</div>
+<header class="nav">
+<div class="wrap">
+<a href="#inicio" class="logo mono" aria-label="Início">&lt;rbf<span>.dev</span> /&gt;</a>
+<nav class="links" aria-label="Seções">
+<a href="#especialidades">Especialidades</a><a href="#experiencia">Experiência</a><a href="#projetos">Projetos</a><a href="#contato">Contato</a>
 </nav>
+<div style="display:flex;gap:10px">
+<a class="btn btn-s btn-sm" href="./curriculo.pdf" download>Currículo PDF</a>
+<a class="btn btn-p btn-sm" href="https://wa.me/5592999994955">Fale comigo</a>
+</div>
+</div>
 </header>
 
-<main id="topo" class="wrap" style="max-width: 1180px; margin: 0 auto; padding: 24px 24px 80px; display: flex; flex-direction: column; gap: 20px">
-
-<section style="border: 1px solid #16282D; border-radius: 20px; overflow: hidden; background: #0C181C">
-<div class="cover" style="height: 200px; position: relative; display: flex; align-items: flex-end; justify-content: flex-end; padding: 20px 28px; box-sizing: border-box">
-<code style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #7FD9CB; text-align: right; line-height: 1.7">SELECT * FROM carreira<br>WHERE foco IN ('ERP','Fiscal','Dados','Dev');</code>
+<main id="inicio">
+<section class="hero">
+<div class="wrap">
+<div>
+<span class="badge"><span class="dot"></span>Disponível para novas oportunidades</span>
+<h1>Sistemas ERP, regras fiscais e dados <em>funcionando juntos.</em></h1>
+<p class="lead">Sou <b>Ramon Barros Farias</b>, Analista de Suporte e Sistemas ERP com foco em <b>Reforma Tributária (IBS/CBS)</b>, banco de dados <b>SQL</b> e desenvolvimento de sistemas que substituem planilhas por soluções.</p>
+<div class="ctas">
+<a class="btn btn-p" href="https://wa.me/5592999994955"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 20.5l1.8-5.2A8.4 8.4 0 1 1 21 11.5z"/></svg>Conversar no WhatsApp</a>
+<a class="btn btn-s" href="./curriculo.pdf" download><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 19h16"/></svg>Baixar currículo</a>
 </div>
-<div class="hero" style="padding: 0 32px 32px; display: flex; flex-wrap: wrap; gap: 28px; align-items: flex-end; margin-top: -72px; position: relative">
-<div class="avatar" style="width: 168px; height: 168px; border-radius: 50%; border: 4px solid #0C181C; outline: 2px solid #2DD4BF; background: #12262B; overflow: hidden; flex-shrink: 0">
-<img src="./foto.jpg" alt="Foto de Ramon Barros Farias" style="width: 100%; height: 100%; object-fit: cover; display: block">
-</div>
-<div style="flex: 999 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 8px">
-<div style="display: inline-flex; align-self: flex-start; align-items: center; gap: 8px; padding: 4px 12px; border-radius: 999px; border: 1px solid #1F4A45; background: #0E2A27; font-size: 12px; color: #99F6E4; font-family: 'JetBrains Mono', monospace"><span style="width: 8px; height: 8px; border-radius: 50%; background: #2DD4BF"></span>Aberto a oportunidades</div>
-<h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 44px; line-height: 1.1; font-weight: 700; letter-spacing: -0.02em">Ramon Barros Farias</h1>
-<p class="sub" style="margin: 0; font-size: 18px; color: #CFE0E2">Analista de Suporte e Sistemas ERP · Reforma Tributária (IBS/CBS) · SQL · Desenvolvedor Web</p>
-<p style="margin: 0; font-size: 14px; color: #A9BDC1">Manaus/AM · São Paulo/SP · Patrimônio Tecnologia Ltda · Pós-graduado em Banco de Dados</p>
-</div>
-<div class="hbtns" style="display: flex; flex-wrap: wrap; gap: 12px">
-<a href="mailto:rbf.docs@gmail.com" class="hbtn" style="min-height: 44px; padding: 0 22px; display: inline-flex; align-items: center; border-radius: 999px; background: #2DD4BF; color: #04201C; font-weight: 600">Contato</a>
-<a href="https://linktr.ee/ramonbf" class="hbtn" style="min-height: 44px; padding: 0 22px; display: inline-flex; align-items: center; border-radius: 999px; border: 1px solid #2B4A50; color: #E6F1F2; font-weight: 500">Linktree</a>
-<a href="https://github.com/RamonBarrosFarias" class="hbtn" style="min-height: 44px; padding: 0 22px; display: inline-flex; align-items: center; border-radius: 999px; border: 1px solid #2B4A50; color: #E6F1F2; font-weight: 500">GitHub</a>
+<div class="meta">
+<span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Manaus/AM · São Paulo/SP</span>
+<span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>Patrimônio Tecnologia Ltda</span>
 </div>
 </div>
-</section>
-
-<div class="cols" style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start">
-
-<div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
-
-<section id="sobre" style="border: 1px solid #16282D; border-radius: 20px; background: #0C181C; padding: 28px 32px" class="box">
-<p style="margin: 0 0 8px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #2DD4BF">// sobre</p>
-<h2 style="margin: 0 0 12px; font-family: 'Space Grotesk', sans-serif; font-size: 24px">Resumo do perfil</h2>
-<p style="margin: 0; color: #CFE0E2">Graduado em Gestão de TI e pós-graduado em Banco de Dados, com experiência em suporte a sistemas ERP, processos fiscais (IBS/CBS, IVA, split payment), testes funcionais (QA) e SQL (ADS e SQL Server). Vivência prévia em coordenação de Service Desk e atendimento ao usuário. Também desenvolvo sistemas próprios e para clientes — web, desktop e mobile — transformando planilhas e rotinas em aplicações.</p>
-</section>
-
-<section id="experiencia" style="border: 1px solid #16282D; border-radius: 20px; background: #0C181C; padding: 28px 32px" class="box">
-<p style="margin: 0 0 8px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #2DD4BF">// experiência</p>
-<h2 style="margin: 0 0 20px; font-family: 'Space Grotesk', sans-serif; font-size: 24px">Experiência profissional</h2>
-<div style="display: flex; flex-direction: column; gap: 0; border-left: 1px solid #1F3A3F; margin-left: 6px">
-
-<div style="position: relative; padding: 0 0 24px 26px">
-<span style="position: absolute; left: -7px; top: 6px; width: 12px; height: 12px; border-radius: 50%; background: #2DD4BF; outline: 4px solid #0C181C"></span>
-<h3 style="margin: 0; font-size: 17px; font-weight: 600">Analista de Suporte e Sistemas ERP</h3>
-<p style="margin: 2px 0 10px; font-size: 14px; color: #A9BDC1">Patrimônio Tecnologia Ltda · 2024 – atual</p>
-<p style="margin: 0 0 12px; color: #CFE0E2">Suporte ao sistema Ativo.ERP, orientação aos usuários em usabilidade e rotinas operacionais, testes funcionais e reporte de ocorrências (QA). Domínio em processos fiscais e regras tributárias (entradas de notas, saídas e regularizações), Reforma Tributária (IBS, CBS, IVA, Imposto Seletivo e split payment) e banco de dados SQL em ADS e SQL Server, com passagem pontual por MySQL e OracleDB.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 8px; font-family: 'JetBrains Mono', monospace; font-size: 12px">
-<span style="padding: 4px 10px; border-radius: 6px; background: #12262B; color: #A9E8DE">ERP</span><span style="padding: 4px 10px; border-radius: 6px; background: #12262B; color: #A9E8DE">IBS/CBS</span><span style="padding: 4px 10px; border-radius: 6px; background: #12262B; color: #A9E8DE">QA</span><span style="padding: 4px 10px; border-radius: 6px; background: #12262B; color: #A9E8DE">SQL Server</span><span style="padding: 4px 10px; border-radius: 6px; background: #12262B; color: #A9E8DE">ADS</span>
-</div>
-</div>
-
-<div style="position: relative; padding: 0 0 24px 26px">
-<span style="position: absolute; left: -7px; top: 6px; width: 12px; height: 12px; border-radius: 50%; background: #2B4A50; outline: 4px solid #0C181C"></span>
-<h3 style="margin: 0; font-size: 17px; font-weight: 600">Analista de Tecnologia da Informação</h3>
-<p style="margin: 2px 0 8px; font-size: 14px; color: #A9BDC1">Instituto Evereste · 2023 – 2024</p>
-<p style="margin: 0; color: #CFE0E2">Gestor de projetos: estruturação de Central de Atendimento Service Desk, coordenação da central e atendimento ao público como tester de plataforma.</p>
-</div>
-
-<div style="position: relative; padding: 0 0 24px 26px">
-<span style="position: absolute; left: -7px; top: 6px; width: 12px; height: 12px; border-radius: 50%; background: #2B4A50; outline: 4px solid #0C181C"></span>
-<h3 style="margin: 0; font-size: 17px; font-weight: 600">Assistente de Atendimento</h3>
-<p style="margin: 2px 0 8px; font-size: 14px; color: #A9BDC1">Instituto Evereste · 2022 – 2023</p>
-<p style="margin: 0; color: #CFE0E2">Processos públicos administrativos: planilhas de acompanhamento, atendimento ao público e consultas processuais.</p>
-</div>
-
-<div style="position: relative; padding: 0 0 24px 26px">
-<span style="position: absolute; left: -7px; top: 6px; width: 12px; height: 12px; border-radius: 50%; background: #2B4A50; outline: 4px solid #0C181C"></span>
-<h3 style="margin: 0; font-size: 17px; font-weight: 600">Operador de Telemarketing Receptivo</h3>
-<p style="margin: 2px 0 8px; font-size: 14px; color: #A9BDC1">K C F de Lima Ltda · 2021 – 2022</p>
-<p style="margin: 0; color: #CFE0E2">Atendimento receptivo, planilhas de acompanhamento e consultas processuais.</p>
-</div>
-
-<div style="position: relative; padding: 0 0 0 26px">
-<span style="position: absolute; left: -7px; top: 6px; width: 12px; height: 12px; border-radius: 50%; background: #2B4A50; outline: 4px solid #0C181C"></span>
-<h3 style="margin: 0; font-size: 17px; font-weight: 600">Professor de Cursos Livres</h3>
-<p style="margin: 2px 0 8px; font-size: 14px; color: #A9BDC1">Amazonas Comércio de Livros e Cursos Ltda · 2020</p>
-<p style="margin: 0; color: #CFE0E2">Aulas de marketing digital e pessoal, ambiente e plataforma web, criação de sites (Dreamweaver e VS Code), Photoshop, CorelDraw X7, jogos com Construct 2 e Scratch, Office avançado e manutenção de computadores.</p>
+<div class="photo">
+<div class="img"><img src="./foto.jpg" alt="Foto de Ramon Barros Farias"></div>
+<div class="chip c1"><span class="sq mono">%</span><span><b>IBS · CBS · IS</b><small>Reforma Tributária</small></span></div>
+<div class="chip c2"><span class="sq mono">SQL</span><span><b>SQL Server · ADS</b><small>Consultas e modelagem</small></span></div>
 </div>
 </div>
 </section>
 
-<section id="projetos" style="border: 1px solid #16282D; border-radius: 20px; background: #0C181C; padding: 28px 32px" class="box">
-<p style="margin: 0 0 8px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #2DD4BF">// projetos</p>
-<h2 style="margin: 0 0 20px; font-family: 'Space Grotesk', sans-serif; font-size: 24px">Projetos em destaque</h2>
-<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(240px, 100%), 1fr)); gap: 14px">
-<div class="card" style="border: 1px solid #1C3237; border-radius: 14px; padding: 18px; background: #0F1F23"><h3 style="margin: 0 0 6px; font-size: 16px">Parallello</h3><p style="margin: 0 0 12px; font-size: 14px; color: #A9BDC1">Plataforma que unifica apps de pré-venda, ruptura, acompanhamento de vendas e pesquisa de relatórios.</p><p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #7FD9CB">Electron · React · SQL</p></div>
-<div class="card" style="border: 1px solid #1C3237; border-radius: 14px; padding: 18px; background: #0F1F23"><h3 style="margin: 0 0 6px; font-size: 16px">ATIVO PDV</h3><p style="margin: 0 0 12px; font-size: 14px; color: #A9BDC1">Ponto de venda com integração TEF via CliSiTef.</p><p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #7FD9CB">Desktop · TEF</p></div>
-<div class="card" style="border: 1px solid #1C3237; border-radius: 14px; padding: 18px; background: #0F1F23"><h3 style="margin: 0 0 6px; font-size: 16px">Ativo.OS</h3><p style="margin: 0 0 12px; font-size: 14px; color: #A9BDC1">Gestão de ordens de serviço na web.</p><a href="https://ativo-os.vercel.app" style="font-family: 'JetBrains Mono', monospace; font-size: 12px">ativo-os.vercel.app ↗</a></div>
-<div class="card" style="border: 1px solid #1C3237; border-radius: 14px; padding: 18px; background: #0F1F23"><h3 style="margin: 0 0 6px; font-size: 16px">Área92 ADM</h3><p style="margin: 0 0 12px; font-size: 14px; color: #A9BDC1">Gestão financeira e de membros.</p><p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #7FD9CB">Electron · React · Supabase</p></div>
-<div class="card" style="border: 1px solid #1C3237; border-radius: 14px; padding: 18px; background: #0F1F23"><h3 style="margin: 0 0 6px; font-size: 16px">Reloponto ADM</h3><p style="margin: 0 0 12px; font-size: 14px; color: #A9BDC1">Contratos e contas a receber.</p><p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #7FD9CB">Electron · SQLite · Supabase</p></div>
-<div class="card" style="border: 1px solid #1C3237; border-radius: 14px; padding: 18px; background: #0F1F23"><h3 style="margin: 0 0 6px; font-size: 16px">Análise de Crédito</h3><p style="margin: 0 0 12px; font-size: 14px; color: #A9BDC1">Score de clientes a partir de consultas SQL.</p><p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #7FD9CB">SQL · Dados</p></div>
+<div class="wrap">
+<div class="stats">
+<div class="stat"><b>6+ anos</b><span>atuando em TI</span></div>
+<div class="stat"><b>10+</b><span>sistemas desenvolvidos</span></div>
+<div class="stat"><b>2</b><span>formações em TI e dados</span></div>
+<div class="stat"><b>ERP</b><span>suporte, QA e fiscal</span></div>
 </div>
-</section>
 </div>
 
-<aside style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
-
-<section style="border: 1px solid #16282D; border-radius: 20px; background: #0C181C; padding: 24px" class="box">
-<p style="margin: 0 0 14px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #2DD4BF">// stack</p>
-<div style="display: flex; flex-wrap: wrap; gap: 8px; font-size: 13px">
-<span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #24433F; color: #CFE0E2">SQL Server</span><span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #24433F; color: #CFE0E2">Advantage DB</span><span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #24433F; color: #CFE0E2">MySQL</span><span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #24433F; color: #CFE0E2">OracleDB</span><span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #24433F; color: #CFE0E2">React</span><span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #24433F; color: #CFE0E2">Vite</span><span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #24433F; color: #CFE0E2">Electron</span><span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #24433F; color: #CFE0E2">Supabase</span><span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #24433F; color: #CFE0E2">PWA</span><span style="padding: 6px 12px; border-radius: 999px; border: 1px solid #24433F; color: #CFE0E2">VBA / Excel</span>
+<section class="sec" id="especialidades">
+<div class="wrap">
+<p class="eyebrow mono">// especialidades</p>
+<h2>Onde eu gero resultado</h2>
+<p class="sub">Uma combinação pouco comum: entendo a regra fiscal, o banco de dados por trás dela e sei construir a ferramenta que resolve.</p>
+<div class="bento">
+<article class="card b1">
+<div class="icb"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16v16H4z"/><path d="M4 9h16M9 9v11"/></svg></div>
+<h3>Suporte e sistemas ERP</h3>
+<p>Suporte ao Ativo.ERP, orientação aos usuários em rotinas operacionais, testes funcionais e reporte de ocorrências (QA) para manter o sistema confiável no dia a dia.</p>
+<div class="tags"><span class="tag">Ativo.ERP</span><span class="tag">Suporte ao usuário</span><span class="tag">Testes funcionais</span><span class="tag">QA</span></div>
+</article>
+<article class="card b2">
+<div class="icb mono" style="font-weight:600">%</div>
+<h3>Reforma Tributária</h3>
+<p>IBS, CBS, IVA, Imposto Seletivo e split payment na teoria e na parametrização.</p>
+</article>
+<article class="card b3">
+<div class="icb"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg></div>
+<h3>Banco de dados</h3>
+<p>Consultas, relatórios e tabelas relacionais em SQL Server e ADS.</p>
+</article>
+<article class="card b4">
+<div class="icb"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m8 8-5 4 5 4M16 8l5 4-5 4M14 4l-4 16"/></svg></div>
+<h3>Desenvolvimento de sistemas</h3>
+<p>Transformo planilhas e processos manuais em aplicações web, desktop e mobile — de pré-venda e precificação a PDV com TEF.</p>
+<div class="tags"><span class="tag">React</span><span class="tag">Electron</span><span class="tag">Supabase</span><span class="tag">PWA</span><span class="tag">VBA → App</span></div>
+</article>
+</div>
 </div>
 </section>
 
-<section style="border: 1px solid #16282D; border-radius: 20px; background: #0C181C; padding: 24px" class="box">
-<p style="margin: 0 0 14px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #2DD4BF">// competências</p>
-<ul style="margin: 0; padding: 0 0 0 18px; color: #CFE0E2; font-size: 14px; display: flex; flex-direction: column; gap: 4px">
-<li>Desenvolvimento web</li><li>Administração de banco de dados</li><li>Processos fiscais e tributários</li><li>Testes funcionais (QA)</li><li>Redes e manutenção de computadores</li><li>Office avançado</li><li>Marketing digital</li><li>CorelDraw, Photoshop e fotografia</li><li>Compras públicas</li>
-</ul>
-</section>
-
-<section id="formacao" style="border: 1px solid #16282D; border-radius: 20px; background: #0C181C; padding: 24px" class="box">
-<p style="margin: 0 0 14px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #2DD4BF">// formação</p>
-<h3 style="margin: 0; font-size: 15px">Pós-graduação em Banco de Dados</h3>
-<p style="margin: 2px 0 14px; font-size: 13px; color: #A9BDC1">Centro Universitário Fametro · 2023</p>
-<h3 style="margin: 0; font-size: 15px">Gestão da Tecnologia da Informação</h3>
-<p style="margin: 2px 0 0; font-size: 13px; color: #A9BDC1">Universidade Paulista – UNIP · 2019</p>
-</section>
-
-<section style="border: 1px solid #1F4A45; border-radius: 20px; background: #0E2226; padding: 24px" class="box">
-<p style="margin: 0 0 14px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #2DD4BF">// contato</p>
-<div style="display: flex; flex-direction: column; gap: 10px; font-size: 14px">
-<a href="mailto:rbf.docs@gmail.com">rbf.docs@gmail.com</a>
-<a href="https://wa.me/5592999994955">(92) 99999-4955</a>
-<a href="https://linktr.ee/ramonbf">linktr.ee/ramonbf</a>
-<span style="color: #A9BDC1">Manaus/AM · São Paulo/SP</span>
+<section class="sec" id="experiencia">
+<div class="wrap tl">
+<div class="tl-side">
+<p class="eyebrow mono">// experiência</p>
+<h2>Trajetória</h2>
+<p class="sub" style="margin-bottom:24px">Do atendimento e da sala de aula ao suporte de sistemas ERP e à área fiscal.</p>
+</div>
+<div class="jobs">
+<article class="job now"><div class="when mono">2024 — atual</div><div><h3>Analista de Suporte e Sistemas ERP</h3><p class="org">Patrimônio Tecnologia Ltda</p><ul><li>Suporte ao Ativo.ERP e orientação aos usuários.</li><li>Testes funcionais e reporte de ocorrências (QA).</li><li>Processos fiscais: entradas, saídas e regularizações de notas.</li><li>Reforma Tributária: IBS, CBS, IVA, Imposto Seletivo e split payment.</li><li>SQL em ADS e SQL Server, com uso pontual de MySQL e Oracle.</li></ul></div></article>
+<article class="job"><div class="when mono">2023 — 2024</div><div><h3>Analista de Tecnologia da Informação</h3><p class="org">Instituto Evereste</p><p>Estruturação da Central de Atendimento (Service Desk), coordenação da equipe e testes de plataforma.</p></div></article>
+<article class="job"><div class="when mono">2022 — 2023</div><div><h3>Assistente de Atendimento</h3><p class="org">Instituto Evereste</p><p>Processos públicos administrativos, planilhas de acompanhamento e consultas processuais.</p></div></article>
+<article class="job"><div class="when mono">2021 — 2022</div><div><h3>Operador de Telemarketing Receptivo</h3><p class="org">K C F de Lima Ltda</p><p>Atendimento receptivo ao cliente e registro de acompanhamentos.</p></div></article>
+<article class="job"><div class="when mono">2020</div><div><h3>Professor de Cursos Livres</h3><p class="org">Amazonas Comércio de Livros e Cursos Ltda</p><p>Marketing digital, criação de sites, Photoshop, CorelDraw, jogos, Office e manutenção de computadores.</p></div></article>
+</div>
 </div>
 </section>
-</aside>
+
+<section class="sec" id="projetos">
+<div class="wrap">
+<p class="eyebrow mono">// projetos</p>
+<h2>Projetos em destaque</h2>
+<p class="sub">Sistemas que desenvolvi para mim e para clientes, quase sempre nascidos de uma planilha que já não dava conta.</p>
+<div class="proj">
+<article class="pc"><div class="top"><span class="kind">Desktop</span></div><h3>Parallello</h3><p>Plataforma que unifica apps de pré-venda, ruptura, acompanhamento de vendas e pesquisa de relatórios.</p><span class="st mono">Electron · React · SQL</span></article>
+<article class="pc"><div class="top"><span class="kind">Varejo</span></div><h3>ATIVO PDV</h3><p>Ponto de venda com integração TEF via CliSiTef.</p><span class="st mono">Desktop · TEF</span></article>
+<article class="pc"><div class="top"><span class="kind">Web</span><a class="mono" href="https://ativo-os.vercel.app" style="font-size:12.5px;color:var(--ac2)">ver online ↗</a></div><h3>Ativo.OS</h3><p>Gestão de ordens de serviço direto no navegador.</p><span class="st mono">React · Vercel</span></article>
+<article class="pc"><div class="top"><span class="kind">Desktop</span></div><h3>Área92 ADM</h3><p>Gestão financeira e de membros.</p><span class="st mono">Electron · React · Supabase</span></article>
+<article class="pc"><div class="top"><span class="kind">Desktop</span></div><h3>Reloponto ADM</h3><p>Contratos e contas a receber.</p><span class="st mono">Electron · SQLite · Supabase</span></article>
+<article class="pc"><div class="top"><span class="kind">Dados</span></div><h3>Análise de Crédito</h3><p>Score de clientes calculado a partir de consultas SQL.</p><span class="st mono">SQL · Score</span></article>
+</div>
+</div>
+</section>
+
+<section class="sec">
+<div class="wrap two">
+<article class="card">
+<p class="eyebrow mono" style="margin:0">// stack</p>
+<div class="grp"><h4>Banco de dados</h4><div class="tags" style="margin:0"><span class="tag">SQL Server</span><span class="tag">Advantage DB</span><span class="tag">MySQL</span><span class="tag">OracleDB</span><span class="tag">SQLite</span></div></div>
+<div class="grp"><h4>Desenvolvimento</h4><div class="tags" style="margin:0"><span class="tag">React</span><span class="tag">Vite</span><span class="tag">Electron</span><span class="tag">Supabase</span><span class="tag">PWA</span><span class="tag">VBA / Excel</span></div></div>
+<div class="grp"><h4>Outras competências</h4><div class="tags" style="margin:0"><span class="tag">Testes (QA)</span><span class="tag">Redes</span><span class="tag">Office avançado</span><span class="tag">Marketing digital</span><span class="tag">Photoshop · CorelDraw</span><span class="tag">Compras públicas</span></div></div>
+</article>
+<article class="card">
+<p class="eyebrow mono" style="margin:0">// formação</p>
+<div class="edu">
+<div><b>Pós-graduação em Banco de Dados</b><span>Centro Universitário Fametro · 2023</span></div>
+<div><b>Gestão da Tecnologia da Informação</b><span>Universidade Paulista – UNIP · 2019</span></div>
+</div>
+</article>
+</div>
+</section>
+
+<div class="wrap" id="contato">
+<section class="cta">
+<div>
+<p class="eyebrow mono">// contato</p>
+<h2>Vamos conversar?</h2>
+<p>Aberto a oportunidades em suporte e sistemas ERP, área fiscal e dados, e a projetos de desenvolvimento.</p>
+</div>
+<div class="clist">
+<a class="cl" href="https://wa.me/5592999994955"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 20.5l1.8-5.2A8.4 8.4 0 1 1 21 11.5z"/></svg>(92) 99999-4955<small>WhatsApp</small></a>
+<a class="cl" href="mailto:rbf.docs@gmail.com"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>rbf.docs@gmail.com<small>E-mail</small></a>
+<a class="cl" href="https://github.com/RamonBarrosFarias"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m8 8-5 4 5 4M16 8l5 4-5 4"/></svg>github.com/RamonBarrosFarias<small>GitHub</small></a>
+<a class="cl" href="https://linktr.ee/ramonbf"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>linktr.ee/ramonbf<small>Links</small></a>
+</div>
+</section>
 </div>
 </main>
 
-<footer style="border-top: 1px solid #16282D; padding: 24px; text-align: center; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8AA2A6">© 2026 Ramon Barros Farias · feito com código e café</footer>
+<footer><div class="wrap"><span>© 2026 Ramon Barros Farias</span><span class="mono">feito com código e café</span></div></footer>
 </div>
+
 </body>
 </html>
