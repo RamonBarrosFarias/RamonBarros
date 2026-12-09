@@ -169,11 +169,17 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
  .cta{padding:28px 22px;margin-top:72px;border-radius:22px}
  .cl small{display:none}
 }
+
+/* parallax + reveal */
+.px{will-change:transform}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.px{transform:none!important}.rv{opacity:1;transform:none;transition:none}}
 </style>
 </head>
 <body>
 <div class="frame site" style="">
-<div class="gridbg"></div><div class="glow"></div>
+<div class="gridbg px" data-speed="0.45"></div><div class="glow px" data-speed="0.25"></div>
 
 <header class="nav">
 <div class="wrap">
@@ -182,7 +188,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 <a href="#especialidades">Especialidades</a><a href="#experiencia">Experiência</a><a href="#projetos">Projetos</a><a href="#contato">Contato</a>
 </nav>
 <div style="display:flex;gap:10px">
-<a class="btn btn-s btn-sm" href="./curriculo.pdf" download>Currículo PDF</a>
 <a class="btn btn-p btn-sm" href="https://wa.me/5592999994955">Fale comigo</a>
 </div>
 </div>
@@ -197,7 +202,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 <p class="lead">Sou <b>Ramon Barros Farias</b>, Analista de Suporte e Sistemas ERP com foco em <b>Reforma Tributária (IBS/CBS)</b>, banco de dados <b>SQL</b> e desenvolvimento de sistemas que substituem planilhas por soluções.</p>
 <div class="ctas">
 <a class="btn btn-p" href="https://wa.me/5592999994955"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 20.5l1.8-5.2A8.4 8.4 0 1 1 21 11.5z"/></svg>Conversar no WhatsApp</a>
-<a class="btn btn-s" href="./curriculo.pdf" download><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 19h16"/></svg>Baixar currículo</a>
+<a class="btn btn-s" href="https://www.linkedin.com/in/ramon-barros92/" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>Ver LinkedIn</a>
 </div>
 <div class="meta">
 <span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Manaus/AM · São Paulo/SP</span>
@@ -205,9 +210,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 </div>
 </div>
 <div class="photo">
-<div class="img"><img src="./foto.jpg" alt="Foto de Ramon Barros Farias"></div>
-<div class="chip c1"><span class="sq mono">%</span><span><b>IBS · CBS · IS</b><small>Reforma Tributária</small></span></div>
-<div class="chip c2"><span class="sq mono">SQL</span><span><b>SQL Server · ADS</b><small>Consultas e modelagem</small></span></div>
+<div class="img px" data-speed="-0.05"><img src="./foto.jpg" alt="Foto de Ramon Barros Farias"></div>
+<div class="chip c1 px" data-speed="-0.16"><span class="sq mono">%</span><span><b>IBS · CBS · IS</b><small>Reforma Tributária</small></span></div>
+<div class="chip c2 px" data-speed="0.08"><span class="sq mono">SQL</span><span><b>SQL Server · ADS</b><small>Consultas e modelagem</small></span></div>
 </div>
 </div>
 </section>
@@ -314,6 +319,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 <div class="clist">
 <a class="cl" href="https://wa.me/5592999994955"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 20.5l1.8-5.2A8.4 8.4 0 1 1 21 11.5z"/></svg>(92) 99999-4955<small>WhatsApp</small></a>
 <a class="cl" href="mailto:rbf.docs@gmail.com"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>rbf.docs@gmail.com<small>E-mail</small></a>
+<a class="cl" href="https://www.linkedin.com/in/ramon-barros92/" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>linkedin.com/in/ramon-barros92<small>LinkedIn</small></a>
 <a class="cl" href="https://github.com/RamonBarrosFarias"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m8 8-5 4 5 4M16 8l5 4-5 4"/></svg>github.com/RamonBarrosFarias<small>GitHub</small></a>
 <a class="cl" href="https://linktr.ee/ramonbf"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>linktr.ee/ramonbf<small>Links</small></a>
 </div>
@@ -324,5 +330,20 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 <footer><div class="wrap"><span>© 2026 Ramon Barros Farias</span><span class="mono">feito com código e café</span></div></footer>
 </div>
 
+<script>
+(function(){
+ var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+ var items=[].slice.call(document.querySelectorAll('[data-speed]'));
+ var ticking=false;
+ function upd(){var y=window.scrollY||0;var mob=window.innerWidth<640;
+  items.forEach(function(el){var s=parseFloat(el.getAttribute('data-speed'))||0;if(mob)s*=0.5;el.style.transform='translate3d(0,'+(y*s).toFixed(1)+'px,0)';});ticking=false;}
+ if(!reduce){window.addEventListener('scroll',function(){if(!ticking){requestAnimationFrame(upd);ticking=true;}},{passive:true});upd();}
+ var rv=[].slice.call(document.querySelectorAll('.card,.job,.pc,.stats,.cta,.sec h2'));
+ rv.forEach(function(el){el.classList.add('rv');});
+ if(reduce||!('IntersectionObserver' in window)){rv.forEach(function(el){el.classList.add('in');});return;}
+ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var d=0;var sib=e.target.parentNode?[].indexOf.call(e.target.parentNode.children,e.target):0;e.target.style.transitionDelay=Math.min(sib,5)*70+'ms';e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:0.12,rootMargin:'0px 0px -40px 0px'});
+ rv.forEach(function(el){io.observe(el);});
+})();
+</script>
 </body>
 </html>
